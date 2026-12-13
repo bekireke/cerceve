@@ -129,3 +129,4 @@ button.ikon.dilDugme { font-size: 10.5px; width: auto; min-width: 44px; padding:
 button.ikon.dilDugme b { color: inherit; font-weight: 700; }
 button.ikon.dilDugme span { opacity: .45; }
 button.ikon.dilDugme i { font-style: normal; opacity: .35; margin: 0 3px; }
+.sol > .kartBas:first-child .etiket { flex-shrink: 0; }
