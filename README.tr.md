@@ -4,6 +4,10 @@
 
 [English](README.md) · [Kullanım kılavuzu](KULLANIM.md) · [Usage guide](USAGE.md)
 
+![1080×1920'de Instagram Reels, TikTok, YouTube Shorts ve Instagram Story katmanları; her kenarda kapanan piksel](docs/platforms_tr.png)
+
+<sub>Soldan sağa: Instagram Reels, TikTok, YouTube Shorts, Instagram Story (1080×1920).</sub>
+
 Instagram Reels, Story, TikTok ya da YouTube Shorts'u seçip **Uygula**'ya basınca timeline'ın en üst izine saydam bir katman girer. Katmanda şunlar var:
 
 - **Platform arayüzü:** düğmeler, kullanıcı adı, açıklama ve menülerin çizimle yaklaşık hâli. Logo ya da gerçek uygulama ikonu kullanılmaz.
@@ -14,6 +18,10 @@ Instagram Reels, Story, TikTok ya da YouTube Shorts'u seçip **Uygula**'ya bası
 Platformu ya da bir ayarı değiştirince katman kendiliğinden güncellenir. Panel **Türkçe ve İngilizce** kullanılabilir (üstteki TR/EN düğmesi).
 
 > Katman videoya basılır. Dışa aktarmadan önce kaldır (panel hatırlatır).
+
+## Panel
+
+<img src="docs/panel_tr.png" alt="Premiere Pro'da TikTok seçili Çerçeve paneli" width="620">
 
 ## Özellikler
 

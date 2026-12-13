@@ -171,7 +171,7 @@
 
   function karoOran(id) { return { reels: '9:16', reelsAd: '9:16 · ' + t('reklam'), story: '9:16', tiktok: '9:16', shorts: '9:16', hepsi: t('enSiki'), ytAd169: '16:9 · ' + t('reklam'), ytAd11: '1:1 · ' + t('reklam') }[id] || ''; }
   function karoAd(id) { return { reels: 'Instagram Reels', reelsAd: t('pReelsAd'), story: 'Instagram Story', tiktok: 'TikTok', shorts: 'YouTube Shorts', hepsi: t('pHepsi'), ytAd169: t('pYtAd'), ytAd11: t('pYtAd') }[id]; }
-  function platformAdi(p) { return p.id === 'reelsAd' ? t('pReelsAdUzun') : p.id === 'hepsi' ? t('pHepsiUzun') : p.ad; }
+  function platformAdi(p) { return p.id === 'reelsAd' ? t('pReelsAdUzun') : p.id === 'hepsi' ? t('pHepsiUzun') : p.id === 'ytAd169' ? t('pYtAd') + ' 16:9' : p.id === 'ytAd11' ? t('pYtAd') + ' 1:1' : p.ad; }
   function karolariCiz() {
     var k = $('platformlar'); k.innerHTML = '';
     var liste = [{ id: 'yok', ad: t('yok'), alt: t('safeYok') }].concat(G.PLATFORMS.map(function (p) { return { id: p.id, ad: karoAd(p.id) || p.ad, alt: karoOran(p.id) }; }));

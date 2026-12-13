@@ -166,6 +166,8 @@
     if (!p) return T ? T.t('ozel') : 'Özel';
     if (T && p.id === 'reelsAd') return T.t('pReelsAdUzun');
     if (T && p.id === 'hepsi') return T.t('pHepsiUzun');
+    if (T && p.id === 'ytAd169') return T.t('pYtAd') + ' 16:9';
+    if (T && p.id === 'ytAd11') return T.t('pYtAd') + ' 1:1';
     return p.ad;
   }
 

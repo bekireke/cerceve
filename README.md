@@ -4,6 +4,10 @@
 
 [Türkçe](README.tr.md) · [Usage guide](USAGE.md) · [Kullanım kılavuzu](KULLANIM.md)
 
+![Instagram Reels, TikTok, YouTube Shorts and Instagram Story layers at 1080×1920, with the covered pixels on each edge](docs/platforms_en.png)
+
+<sub>Left to right: Instagram Reels, TikTok, YouTube Shorts, Instagram Story (1080×1920).</sub>
+
 Pick Instagram Reels, Story, TikTok or YouTube Shorts, press **Apply**, and a transparent layer goes onto the top track of your timeline. On it you get:
 
 - **The platform interface:** a drawn approximation of the buttons, username, caption and menus. No logos or real app icons are used.
@@ -14,6 +18,10 @@ Pick Instagram Reels, Story, TikTok or YouTube Shorts, press **Apply**, and a tr
 When you change the platform or any setting, the layer updates itself. The interface is available in **Turkish and English** (TR/EN button in the header).
 
 > The layer renders into your video. Remove it before export (the panel reminds you).
+
+## The panel
+
+<img src="docs/panel_en.png" alt="Çerçeve panel in Premiere Pro with TikTok selected" width="620">
 
 ## Features
 
