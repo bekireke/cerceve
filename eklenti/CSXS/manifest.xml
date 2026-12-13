@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtensionManifest Version="10.0" ExtensionBundleId="com.bekireke.cerceve" ExtensionBundleVersion="2.0.0" ExtensionBundleName="Çerçeve">
+  <ExtensionList>
+    <Extension Id="com.bekireke.cerceve.panel" Version="2.0.0"/>
+  </ExtensionList>
+  <ExecutionEnvironment>
+    <HostList>
+      <Host Name="PPRO" Version="[22.0,99.9]"/>
+    </HostList>
+    <LocaleList>
+      <Locale Code="All"/>
+    </LocaleList>
+    <RequiredRuntimeList>
+      <RequiredRuntime Name="CSXS" Version="10.0"/>
+    </RequiredRuntimeList>
+  </ExecutionEnvironment>
+  <DispatchInfoList>
+    <Extension Id="com.bekireke.cerceve.panel">
+      <DispatchInfo Host="PPRO">
+        <Resources>
+          <MainPath>./index.html</MainPath>
+          <ScriptPath>./jsx/cerceve.jsx</ScriptPath>
+          <CEFCommandLine>
+            <Parameter>--enable-nodejs</Parameter>
+            <Parameter>--mixed-context</Parameter>
+            <Parameter>--allow-file-access-from-files</Parameter>
+          </CEFCommandLine>
+        </Resources>
+        <Lifecycle>
+          <AutoVisible>true</AutoVisible>
+        </Lifecycle>
+        <UI>
+          <Type>Panel</Type>
+          <Menu>Çerçeve</Menu>
+          <Geometry>
+            <Size><Height>860</Height><Width>330</Width></Size>
+            <MinSize><Height>300</Height><Width>280</Width></MinSize>
+            <MaxSize><Height>3000</Height><Width>900</Width></MaxSize>
+          </Geometry>
+          <Icons/>
+        </UI>
+      </DispatchInfo>
+    </Extension>
+  </DispatchInfoList>
+</ExtensionManifest>

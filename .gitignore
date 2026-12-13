@@ -1,0 +1,16 @@
+# CEP hata ayıklama dosyası (yerel port açar) / CEP debug file (opens a local port)
+eklenti/.debug
+
+# Panel çıktıları / panel output
+*.png
+*.guides
+!docs/*.png
+
+# Platform şablonları yeniden dağıtılmaz / platform templates are not redistributed
+*.zip
+*.psd
+*.ai
+
+Thumbs.db
+desktop.ini
+.DS_Store

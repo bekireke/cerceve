@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Çerçeve</title>
+<link rel="stylesheet" href="css/panel.css">
+</head>
+<body>
+<div id="seritOverlay" class="serit gizli"></div>
+
+<header class="ust">
+  <div class="marka"><span class="logo"></span><span>Çerçeve</span></div>
+  <span class="satir sag0">
+    <button id="btnDil" class="ikon dilDugme" data-t-title="dilBaslik">TR/EN</button>
+    <button id="btnYenile" class="ikon" data-t-title="yenileBaslik">↻</button>
+  </span>
+</header>
+
+<div class="duzen">
+  <!-- SOL: önizleme ve uygulama -->
+  <aside class="sol kart">
+    <div class="kartBas"><span class="etiket" data-t="onizleme"></span><span class="sekans"><b id="seqBoyut">—</b> · <span id="seqAd"></span></span></div>
+    <div class="tuvalKutu"><canvas id="tuval"></canvas></div>
+    <div id="olcu" class="olcu"></div>
+    <div class="ikiliKutu katmanSecim">
+      <label class="kucuk"><input type="checkbox" id="kArayuz"> <span data-t="kArayuz"></span></label>
+      <label class="kucuk"><input type="checkbox" id="kCizgi"> <span data-t="kCizgi"></span></label>
+      <label class="kucuk"><input type="checkbox" id="kKarart"> <span data-t="kKarart"></span></label>
+      <label class="kucuk"><input type="checkbox" id="kOlcu"> <span data-t="kOlcu"></span></label>
+      <label class="kucuk"><input type="checkbox" id="kKesim"> <span data-t="kKesim"></span></label>
+    </div>
+    <div class="eylem">
+      <button id="btnUygula" class="ana"></button>
+      <button id="btnDosya" data-t="gercekKilavuz" data-t-title="gercekKilavuzBaslik"></button>
+    </div>
+    <p id="bilgiUygula" class="ipucu" data-th="bilgiUygula"></p>
+    <div id="kKart" class="kart icKart gizli">
+      <div class="kartBas"><span class="etiket" data-t="katmanKart"></span><span class="nokta"></span></div>
+      <div class="satir"><span id="kAd" class="soluk"></span></div>
+      <label class="opak"><span data-t="opaklik"></span> <input type="range" id="kOpak" min="10" max="100" step="5"> <span id="kOpakDeger">100%</span></label>
+      <div class="dugmeler">
+        <button id="kGizle" data-t="gizleGoster"></button>
+        <button id="kKaldir" class="tehlike" data-t="kaldir"></button>
+      </div>
+    </div>
+    <div class="dugmeler"><button id="btnPng" data-t="pngKaydet"></button><button id="btnKlasor" data-t="klasoruAc"></button></div>
+  </aside>
+
+  <!-- SAĞ: sekmeler -->
+  <main class="sag">
+    <nav class="sekmeler">
+      <button data-sekme="safe" class="acik" data-t="sekmeSafe"></button>
+      <button data-sekme="ozel" data-t="sekmeOzel"></button>
+      <button data-sekme="arayuz" data-t="sekmeArayuz"></button>
+    </nav>
+
+    <!-- SAFE ZONE -->
+    <section class="bolme acik" data-bolme="safe">
+      <div class="kart">
+        <div class="kartBas"><span class="etiket" data-t="platformlar"></span><span class="renk" data-hedef="safeRenk" data-t-title="cizgiRengi"></span></div>
+        <p class="ipucu" data-t="platformIpucu"></p>
+        <div id="platformlar" class="karolar"></div>
+        <div class="dortlu">
+          <label><span data-t="ust"></span><input type="number" id="sTop" min="0"></label>
+          <label><span data-t="alt"></span><input type="number" id="sBottom" min="0"></label>
+          <label><span data-t="sol"></span><input type="number" id="sLeft" min="0"></label>
+          <label><span data-t="sag"></span><input type="number" id="sRight" min="0"></label>
+        </div>
+        <p class="ipucu" id="refBilgi"></p>
+        <div id="oranUyari" class="uyari gizli" data-t="oranUyari"></div>
+        <label class="kucuk"><input type="checkbox" id="ozelDahil"> <span data-t="ozelDahil"></span></label>
+      </div>
+      <div class="kart">
+        <div class="kartBas"><span class="etiket" data-t="ayniAnda"></span></div>
+        <div id="ekler" class="ekler"></div>
+      </div>
+    </section>
+
+    <!-- ÖZEL -->
+    <section class="bolme" data-bolme="ozel">
+      <div class="kart">
+        <div class="satir presetSatir">
+          <span class="etiket" data-t="presetlerim"></span>
+          <select id="presetListe"></select>
+          <button id="pKaydet" data-t="kaydet"></button>
+          <button id="pSil" data-t="sil"></button>
+        </div>
+        <div class="satir">
+          <input type="text" id="presetAd" data-t-ph="presetAdi">
+          <button id="pAdlandir" data-t="adDegistir" data-t-title="adDegistirBaslik"></button>
+        </div>
+        <div class="satir ince">
+          <a href="#" id="pDisa" data-t="disaAktar"></a> · <a href="#" id="pIce" data-t="iceAktar"></a>
+        </div>
+        <div id="rawBilgi" class="uyari gizli"><span data-t="rawBilgi"></span> <a href="#" id="rawTemizle" data-t="rawTemizle"></a></div>
+      </div>
+
+      <div class="kart">
+        <div class="kartBas"><span class="etiket" data-t="izgara"></span>
+          <span class="satir sag0"><span class="renk" data-hedef="izgaraRenk" data-t-title="izgaraRengi"></span><button id="gSifirla" class="kucukDugme" data-t="sifirla"></button></span></div>
+        <div class="anahtarSatir"><span data-t="ozelIzgara"></span><label class="anahtar"><input type="checkbox" id="gOzel"><i></i></label></div>
+        <div class="ikili">
+          <label><span data-t="satir"></span><input type="number" id="gSatir" min="1" max="24"></label>
+          <label><span data-t="sutun"></span><input type="number" id="gSutun" min="1" max="24"></label>
+        </div>
+        <div class="ikili">
+          <label><span data-t="kenarBoslugu"></span><input type="number" id="gKenar" min="0" max="40" step="0.5"></label>
+          <label><span data-t="aralik"></span><input type="number" id="gAralik" min="0" max="20" step="0.5"></label>
+        </div>
+        <div class="satir secim">
+          <label class="kucuk"><input type="radio" name="gAlan" value="safe"> <span data-t="guvenliAlana"></span></label>
+          <label class="kucuk"><input type="radio" name="gAlan" value="full"> <span data-t="tumKareye"></span></label>
+        </div>
+      </div>
+
+      <div class="kart">
+        <div class="kartBas"><span class="etiket" data-t="yardimci"></span><span class="renk" data-hedef="yatayRenk" data-t-title="yatayRengi"></span></div>
+        <div class="ikiliKutu">
+          <label class="kucuk"><input type="checkbox" id="gUcler"> <span data-t="ucler"></span></label>
+          <label class="kucuk"><input type="checkbox" id="gMerkez"> <span data-t="merkez"></span></label>
+          <label class="kucuk"><input type="checkbox" id="actionSafe"> <span data-t="actionSafe"></span></label>
+          <label class="kucuk"><input type="checkbox" id="titleSafe"> <span data-t="titleSafe"></span></label>
+          <label class="kucuk"><input type="checkbox" id="kapak45"> <span data-t="kapak45"></span> <span class="renk mini" data-hedef="kapakRenk"></span></label>
+        </div>
+      </div>
+    </section>
+
+    <!-- ARAYÜZ (platform arayüzü metinleri ve öğeleri) -->
+    <section class="bolme" data-bolme="arayuz">
+      <p class="ipucu" id="arayuzBilgi"></p>
+      <div class="kart">
+        <div class="kartBas"><span class="etiket" data-t="hesap"></span></div>
+        <div class="form">
+          <label><span data-t="profil"></span><span class="satir"><button id="oFoto" class="kucukDugme" data-t="fotoSec"></button><span id="oFotoAd" class="soluk"></span></span></label>
+          <label><span data-t="kullaniciAdi"></span><input type="text" id="oKullanici"></label>
+          <label><span data-t="aciklama"></span><textarea id="oAciklama" rows="2"></textarea></label>
+          <label><span data-t="baslikUst"></span><input type="text" id="oBaslik"></label>
+          <label><span data-t="begenenlerSatiri"></span><input type="text" id="oBegenenler"></label>
+          <label><span data-t="sesSatiri"></span><input type="text" id="oMuzik"></label>
+          <div class="uclu">
+            <label><span data-t="begeni"></span><input type="text" id="oBegeni"></label>
+            <label><span data-t="yorum"></span><input type="text" id="oYorum"></label>
+            <label><span data-t="paylasim"></span><input type="text" id="oPaylasim"></label>
+          </div>
+          <label><span data-t="kayitSayisi"></span><input type="text" id="oKayit"></label>
+        </div>
+      </div>
+      <div class="kart">
+        <div class="kartBas"><span class="etiket" data-t="ogeler"></span></div>
+        <div class="anahtarlar" id="oGoster"></div>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="renkKutu" class="renkKutu gizli"></div>
+<div id="durum" class="durum"></div>
+
+<script src="js/dil.js"></script>
+<script src="js/guides.js"></script>
+<script src="js/overlay.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
